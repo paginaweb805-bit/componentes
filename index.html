@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PC Builder Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- LOGIN -->
+    <div id="login-box" class="card">
+        <h2>Iniciar Sesión</h2>
+        <input type="text" id="username" placeholder="Usuario">
+        <input type="password" id="password" placeholder="Contraseña">
+        <button onclick="login()">Entrar</button>
+
+        <div id="loading" class="hidden">Validando...</div>
+        <div id="error" class="error hidden">Usuario o contraseña incorrecta</div>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div id="main-content" class="hidden">
+        <h1>🔥 Mejores Componentes para PC (2026)</h1>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Procesador</h3>
+                <p>Intel Core i9 o AMD Ryzen 9 para máximo rendimiento.</p>
+            </div>
+
+            <div class="card">
+                <h3>Tarjeta Gráfica</h3>
+                <p>NVIDIA RTX 4080 / 4090 o AMD RX 7900 XTX.</p>
+            </div>
+
+            <div class="card">
+                <h3>Memoria RAM</h3>
+                <p>32GB DDR5 mínimo para gaming y edición.</p>
+            </div>
+
+            <div class="card">
+                <h3>Almacenamiento</h3>
+                <p>SSD NVMe Gen 4 o Gen 5 para máxima velocidad.</p>
+            </div>
+
+            <div class="card">
+                <h3>Placa Base</h3>
+                <p>Compatible con DDR5 y PCIe 5.0.</p>
+            </div>
+
+            <div class="card">
+                <h3>Fuente de Poder</h3>
+                <p>80+ Gold o Platinum, mínimo 750W.</p>
+            </div>
+        </div>
+
+        <button onclick="logout()" class="logout">Cerrar sesión</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
